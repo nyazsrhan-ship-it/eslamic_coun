@@ -1,0 +1,58 @@
+/* خطوط عربية */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');
+
+@import "tailwindcss";
+
+* {
+  font-family: 'Cairo', sans-serif;
+}
+
+/* أنماط الطباعة */
+@media print {
+  body {
+    background: white !important;
+  }
+  
+  .print\:hidden {
+    display: none !important;
+  }
+  
+  .print\:bg-white {
+    background: white !important;
+  }
+  
+  .print\:text-black {
+    color: black !important;
+  }
+  
+  .print\:border-2 {
+    border: 2px solid #e5e7eb !important;
+  }
+  
+  .print\:border-gray-300 {
+    border-color: #d1d5db !important;
+  }
+  
+  table {
+    page-break-inside: auto;
+  }
+  
+  tr {
+    page-break-inside: avoid;
+    page-break-after: auto;
+  }
+  
+  thead {
+    display: table-header-group;
+  }
+  
+  tfoot {
+    display: table-footer-group;
+  }
+}
+
+/* تحسينات للأرقام العربية */
+.font-mono {
+  font-feature-settings: 'tnum';
+  font-variant-numeric: tabular-nums;
+}
